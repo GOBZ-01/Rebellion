@@ -1,6 +1,9 @@
+/* SR PS5 skin for GamePad Viewer. Load with ?p=1&css=<url of this file>.
+   Based on Istador's PS5 skin (github.com/Istador/gamepadviewer-skins); art by GOBZ-01.
+   shell + touchpad are PNG renders of the original SVGs (originals were 40-50 MB, over jsDelivr's 20 MB cap). */
 /* Shell & Disconnected */
 .custom.controller, .custom.controller::after {
-  background-image: url(shell.svg);
+  background-image: url(shell.png);
   background-size: 100vw auto;
   background-position: left top;
   background-repeat: no-repeat;
@@ -259,7 +262,7 @@
   height: 21.9137vw;
   left: 29.8152vw;
   top: 13.4086vw;
-  background-image: url(touchpad.svg);
+  background-image: url(touchpad.png);
   background-repeat: no-repeat;
   background-size: 42.207492vw 46.827496vw;
   background-position: -1vw -1vw;
