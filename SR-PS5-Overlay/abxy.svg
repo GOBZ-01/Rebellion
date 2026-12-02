@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" viewBox="0 0 912.7 470.5">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2, .st3, .st4, .st5 {
+        fill: none;
+      }
+
+      .st0, .st1, .st2, .st6 {
+        stroke: #666;
+      }
+
+      .st0, .st1, .st4, .st6, .st5 {
+        stroke-width: 8.8px;
+      }
+
+      .st0, .st2, .st3, .st4, .st6 {
+        stroke-miterlimit: 44.2;
+      }
+
+      .st1, .st5 {
+        stroke-linejoin: bevel;
+      }
+
+      .st2, .st3 {
+        stroke-width: 8.8px;
+      }
+
+      .st3, .st4, .st5 {
+        stroke: #99eb00;
+      }
+
+      .st7 {
+        fill: #333;
+        stroke: #1a1a1a;
+        stroke-miterlimit: 44.2;
+        stroke-width: 8.8px;
+      }
+
+      .st6 {
+        fill: #fff;
+      }
+    </style>
+  </defs>
+  <g id="svg5" inkscape:version="1.1.2 (b8e25be833, 2022-02-05)">
+    <sodipodi:namedview id="namedview7" bordercolor="#666666" borderopacity="1.0" fit-margin-bottom="10" fit-margin-left="10" fit-margin-right="10" fit-margin-top="10" inkscape:current-layer="g286" inkscape:cx="602.98522" inkscape:cy="369.53374" inkscape:document-units="mm" inkscape:pagecheckerboard="true" inkscape:pageopacity="0.0" inkscape:pageshadow="2" inkscape:showpageshadow="false" inkscape:window-height="1015" inkscape:window-maximized="0" inkscape:window-width="1833" inkscape:window-x="87" inkscape:window-y="21" inkscape:zoom="0.85242554" pagecolor="#ffffff" showgrid="false"/>
+    <g id="g286" inkscape:label="pressed">
+      <g id="g258" inkscape:label="triag_btn">
+        <circle id="circle254" class="st7" cx="788" cy="345.8" r="92" inkscape:label="triag_bg"/>
+        <path id="path256" class="st4" d="M786.6,289.4l-50.8,90.4h104.2l-53.4-90.4Z" inkscape:label="triag_sym" sodipodi:nodetypes="cccc"/>
+      </g>
+      <g id="g264" inkscape:label="quad_btn">
+        <circle id="circle260" class="st7" cx="566.9" cy="345.8" r="92" inkscape:label="quad_bg"/>
+        <rect id="rect262" class="st3" x="523" y="301.9" width="87.8" height="87.8" inkscape:label="quad_sym"/>
+      </g>
+      <g id="g270" inkscape:label="circle_btn">
+        <circle id="circle266" class="st7" cx="345.8" cy="345.8" r="92" inkscape:label="circle_bg"/>
+        <circle id="circle268" class="st3" cx="345.8" cy="345.8" r="52.1" inkscape:label="circle_sym"/>
+      </g>
+      <g id="g284" inkscape:label="x_btn">
+        <circle id="circle272" class="st7" cx="124.7" cy="345.8" r="92" inkscape:label="x_bg"/>
+        <g id="g282" inkscape:label="x_sym">
+          <path id="path274" class="st5" d="M124.7,345.8l42.4,42.4-42.4-42.4Z" inkscape:label="x_bottom_right"/>
+          <path id="path276" class="st5" d="M124.7,345.8l-42.4,42.4,42.4-42.4Z" inkscape:label="x_bottom_left"/>
+          <path id="path278" class="st5" d="M124.7,345.8l42.4-42.4-42.4,42.4Z" inkscape:label="x_top_right"/>
+          <path id="path280" class="st5" d="M124.7,345.8l-42.4-42.4,42.4,42.4Z" inkscape:label="x_top_left"/>
+        </g>
+      </g>
+    </g>
+    <g id="g26603" inkscape:label="normal">
+      <g id="g26533" inkscape:label="triag_btn">
+        <circle id="circle5303" class="st6" cx="788" cy="124.7" r="92" inkscape:label="triag_bg"/>
+        <path id="path1027" class="st0" d="M786.6,68.3l-50.8,90.4h104.2l-53.4-90.4Z" inkscape:label="triag_sym" sodipodi:nodetypes="cccc"/>
+      </g>
+      <g id="g26540" inkscape:label="quad_btn">
+        <circle id="path4751" class="st6" cx="566.9" cy="124.7" r="92" inkscape:label="quad_bg"/>
+        <rect id="rect2069" class="st2" x="523" y="80.8" width="87.8" height="87.8" inkscape:label="quad_sym"/>
+      </g>
+      <g id="g26547" inkscape:label="circle_btn">
+        <circle id="circle5476" class="st6" cx="345.8" cy="124.7" r="92" inkscape:label="circle_bg"/>
+        <circle id="path1692" class="st2" cx="345.8" cy="124.7" r="52.1" inkscape:label="circle_sym"/>
+      </g>
+      <g id="g26558" inkscape:label="x_btn">
+        <circle id="circle5593" class="st6" cx="124.7" cy="124.7" r="92" inkscape:label="x_bg"/>
+        <g id="g2328" inkscape:label="x_sym">
+          <path id="path2318" class="st1" d="M124.7,124.7l42.4,42.4-42.4-42.4Z" inkscape:label="x_bottom_right"/>
+          <path id="path2320" class="st1" d="M124.7,124.7l-42.4,42.4,42.4-42.4Z" inkscape:label="x_bottom_left"/>
+          <path id="path2236" class="st1" d="M124.7,124.7l42.4-42.4-42.4,42.4Z" inkscape:label="x_top_right"/>
+          <path id="path2322" class="st1" d="M124.7,124.7l-42.4-42.4,42.4,42.4Z" inkscape:label="x_top_left"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

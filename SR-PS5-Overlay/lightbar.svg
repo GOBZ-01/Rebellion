@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1194.3 598.4">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: url(#radial-gradient);
+        stroke: #000;
+        stroke-miterlimit: 11.3;
+        stroke-width: 2.9px;
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="179.9" cy="568" fx="179.9" fy="568" r="204.3" gradientTransform="translate(1737.1295 2760.9041) rotate(-45.1732) scale(4.0774 -4.11)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset="0" stop-color="#1a2800"/>
+      <stop offset=".2" stop-color="#3b5b00"/>
+      <stop offset=".3" stop-color="#588700"/>
+      <stop offset=".5" stop-color="#6fab00"/>
+      <stop offset=".6" stop-color="#81c700"/>
+      <stop offset=".7" stop-color="#8edb00"/>
+      <stop offset=".9" stop-color="#96e700"/>
+      <stop offset="1" stop-color="#99eb00"/>
+    </radialGradient>
+  </defs>
+  <g id="svg5" inkscape:version="1.1.2 (b8e25be833, 2022-02-05)">
+    <sodipodi:namedview id="namedview7" bordercolor="#666666" borderopacity="1.0" fit-margin-bottom="0" fit-margin-left="0" fit-margin-right="0" fit-margin-top="0" inkscape:current-layer="svg5" inkscape:cx="783.71164" inkscape:cy="975.47087" inkscape:document-units="mm" inkscape:pagecheckerboard="true" inkscape:pageopacity="0.0" inkscape:pageshadow="2" inkscape:showpageshadow="false" inkscape:window-height="1015" inkscape:window-maximized="0" inkscape:window-width="1833" inkscape:window-x="1955" inkscape:window-y="15" inkscape:zoom="0.23988415" lock-margins="true" pagecolor="#ffffff" showgrid="false"/>
+    <path id="path9262" class="st0" d="M1157.9,4c3.6,6.8,5.7,14.2,4.8,22.3-15.7,132.6-52,262-76.2,393.3-8.5,67.9-60.7,132.5-132.1,137-233.7,1.5-467.4-1.5-701,0-61,5.2-118.7-36.4-138.5-93.3-29-120.3-53.4-241.8-79.4-362.8-11.2-32.7-13.5-67.7.5-95.4-4.1,4.4-8.6,8.5-13.8,11.9C-13.5,41,6.5,85.5,12.2,119.2c14.7,89.9,43,177.2,56.3,267.2.5,1.9.8,3.9,1.2,5.8,4.9,11.9,4.1,27.4,8.8,39.4,7.4,43.3,22.3,87.2,56.5,116.7,23.6,23.5,54.7,42.4,87.9,47,151.2,3.1,302.6.3,453.9,1.2,95.5-.2,191.2.8,286.6-.2,74.7-11.5,133.4-75.8,148.1-148.5,3.7-12.5,7.4-25,11.2-37.5,6-47.8,23-94.4,30.1-142.2,13.4-72.2,34.6-143.7,40.2-216.9-7.8-18.5-22.2-32.5-34.9-47.4h0Z" inkscape:label="lightbar"/>
+  </g>
+</svg>
